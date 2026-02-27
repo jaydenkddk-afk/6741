@@ -1,0 +1,65 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at top, #1b2a4a, #090b12 60%);
+}
+
+#ui {
+  position: fixed;
+  top: 1rem;
+  left: 1rem;
+  z-index: 20;
+  max-width: 28rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background: color-mix(in oklab, #111a2c 78%, transparent);
+  border: 1px solid #5cd9ff33;
+  backdrop-filter: blur(3px);
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+p {
+  margin: 0.5rem 0;
+  line-height: 1.4;
+}
+
+.stats {
+  display: flex;
+  gap: 1rem;
+  margin: 0.5rem 0;
+  font-variant-numeric: tabular-nums;
+}
+
+button {
+  border: 0;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.8rem;
+  cursor: pointer;
+  background: linear-gradient(130deg, #25dbff, #6f7bff);
+  color: #03101f;
+  font-weight: 700;
+}
+
+#status {
+  color: #d0e4ff;
+  min-height: 1.3rem;
+}
+
+
+canvas {
+  position: fixed;
+  inset: 0;
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Runner 3D</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="ui">
+      <h1>Neon Runner 3D</h1>
+      <p>
+        Move with <strong>A / D</strong> or <strong>← / →</strong>, jump with
+        <strong>Space</strong> or <strong>↑</strong>, slide with <strong>S</strong> or
+        <strong>↓</strong>.
+      </p>
+      <div class="stats">
+        <span>Score: <b id="score">0</b></span>
+        <span>Speed: <b id="speed">0</b></span>
+      </div>
+      <button id="startBtn">Start Run</button>
+      <p id="status">Press Start to run.</p>
+    </div>
+
+    <script type="module" src="game.js"></script>
+  </body>
+</html>
